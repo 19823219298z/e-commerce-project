@@ -1,0 +1,106 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family:cursive;
+    font-size: 20px;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    position: relative;
+    background: url('../imgs/register-bg.jpg') no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+.logo {
+    position: absolute;
+    top: 30px;
+    left: 50px;
+    height: 100px;
+    width: 160px;
+    border-radius: 30px;
+}
+.con{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    padding: 60px 125px;
+    border-radius: 20px;
+    background-color: rgba(236, 245, 252, 0.6);
+    box-shadow: 4px 6px 12px 2px rgba(79, 72, 85, 0.8);
+}
+p.title{
+    text-align: center;
+    font-size: 30px;
+    margin: 30px auto;
+    color: #594250;
+}
+#loginForm {
+    width: 510px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-line{
+    display: flex;  /*让两个标签同行显示*/
+    align-items: center; /* 垂直居中 */
+    gap: 10px; /* label和input的间距 */
+}
+
+/* label*/
+label {
+    width: 25%; 
+    text-align: right;
+    color: #4f4855;
+}
+
+/* input*/
+#username, #password {
+    width: 75%;
+    padding: 10px 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.8);
+}
+/*验证码输入*/
+#verifyCode{
+    width: 49%;
+    padding: 10px 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.8);
+}
+#showVer{
+    display: block;
+    width: 120px;
+    height: 40px;
+    border: 1px solid rgb(86, 61, 74);
+    border-radius: 8px;
+    cursor: pointer;
+    overflow: hidden;
+}
+/*登录*/
+button[type="submit"] {
+    padding: 10px 0;
+    border: none;
+    border-radius: 8px;
+    background: #4f4855;
+    color: white;
+    cursor: pointer;
+    margin-left: 160px; 
+}
+.register{
+    padding: 10px 0 5px 200px;
+}
+.register a{
+    color: rgb(0, 0, 0);
+}
+.register a:hover{
+    color:rgb(254, 104, 67);
+}

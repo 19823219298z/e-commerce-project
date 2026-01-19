@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的设置</title>
+    <link rel="stylesheet" href="css/settings.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="title">账户设置</h1>
+
+        <!-- 个人信息设置 -->
+        <div class="section">
+            <h2 class="section-title">基本信息</h2>
+            <div class="form-group">
+                <label class="form-label">用户名</label>
+                <input type="text" class="form-input" value="祁煜骑鱼吃小鱼0306" disabled>
+            </div>
+            <div class="form-group">
+                <label class="form-label">手机号码</label>
+                <input type="tel" class="form-input" value="138****8888">
+            </div>
+            <div class="form-group">
+                <label class="form-label">电子邮箱</label>
+                <input type="email" class="form-input" value="user@example.com">
+            </div>
+            <div class="form-group">
+                <label class="form-label"></label>
+                <button class="btn">保存修改</button>
+            </div>
+        </div>
+
+        <!-- 安全设置 -->
+        <div class="section">
+            <h2 class="section-title">安全设置</h2>
+            <div class="form-group">
+                <label class="form-label-lopass">登录密码</label>
+                <a href="#">修改密码</a>
+            </div>
+            <div class="form-group">
+                <label class="form-label-paypass">支付密码</label>
+                <a href="#">设置/修改</a>
+            </div>
+            <div class="form-group">
+                <label class="form-label">实名认证</label>
+                <span class="realname-null">未认证</span>
+                <button class="btn">去认证</button>
+            </div>
+        </div>
+
+        <!-- 收货地址设置 -->
+        <div class="section">
+            <h2 class="section-title">收货地址</h2>
+            <div class="address-item">
+                <div>
+                    <p><strong>张三</strong> 13888888888</p>
+                    <p>北京市朝阳区XX街道XX小区XX号楼XX单元</p>
+                </div>
+                <div>
+                    <button class="btn btn-default">编辑</button>
+                    <button class="btn btn-default">删除</button>
+                </div>
+            </div>
+            <button class="btn">添加新地址</button>
+        </div>
+
+        <!-- 通知设置 -->
+        <div class="section">
+            <h2 class="section-title">消息通知</h2>
+            <div class="form-group">
+                <label class="form-label">订单通知</label>
+                <input type="checkbox" checked>
+                <span class="tongzhi">开启短信通知</span>
+            </div>
+            <div class="form-group">
+                <label class="form-label">优惠活动</label>
+                <input type="checkbox" checked>
+                <span class="tongzhi">开启推送通知</span>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

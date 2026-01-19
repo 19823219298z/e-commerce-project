@@ -1,0 +1,180 @@
+[
+    {
+        "id": 1,
+        "name": "服装",
+        "subCategories": [
+            "裙装",
+            "外套",
+            "裤装",
+            "上衣"
+        ],
+        "goodsList": [
+            {
+                "id": 101,
+                "name": "学院套装针织衫秋冬格纹半身裙两件套毛衣秋季显瘦清新韩版",
+                "img": "imgs/fuzhuang1.jpg",
+                "price": 36.9,
+                "sales": 17000,
+                "brand": "裙装"
+            },
+            {
+                "id": 102,
+                "name": "美式高街小恶魔猫爪刺绣 加厚加绒外套 男女冬季情侣保暖 座山雕棉服",
+                "img": "imgs/fuzhuang2.jpg",
+                "price": 75.13,
+                "sales": 2020,
+                "brand": "外套"
+            },
+            {
+                "id": 103,
+                "name": "黑色加绒直筒阔腿裤牛仔裤女 大妈高腰显瘦宽松",
+                "img": " imgs/fuzhuang3.jpg",
+                "price": 48.8,
+                "sales": 800,
+                "brand": "裤装"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "食品",
+        "subCategories": [
+            "粮油速食",
+            "休闲零食",
+            "乳品冲饮"
+        ],
+        "goodsList": [
+            {
+                "id": 201,
+                "name": "统一整箱 粉面蛋肉肠173g大桶装 菜蛋金汤肥牛速食方便面",
+                "img": " imgs/shipin1.jpg",
+                "price": 27.8,
+                "sales": 76000,
+                "brand": "粮油速食"
+            },
+            {
+                "id": 202,
+                "name": "【整箱】米奇多馍片非油炸馒头片饼干 整箱批发",
+                "img": " imgs/shipin2.jpg",
+                "price": 6.56,
+                "sales": 2562410,
+                "brand": "休闲零食"
+            },
+            {
+                "id": 203,
+                "name": "光合颜白桃茉莉牛奶+青提栀子牛奶100%生牛乳奶源营养早餐奶200ml",
+                "img": " imgs/shipin3.jpg",
+                "price": 14.85,
+                "sales": 248500,
+                "brand": "乳品冲饮"
+            },
+            {
+                "id": 204,
+                "name": "【泡泡玛特联名】安慕希茉莉青提酸奶Molly限定款230g*10瓶",
+                "img": " imgs/shipin4.avif",
+                "price": 58.9,
+                "sales": 9000,
+                "brand": "乳品冲饮"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "百货",
+        "subCategories": [
+            "个人护理",
+            "文具教具",
+            "日用百货",
+            "清洁整理"
+        ],
+        "goodsList": [
+            {
+                "id": 301,
+                "name": "多芬洗发水 氨基酸水润干枯烫染 密集修护 丝滑柔顺 大容量洗发水",
+                "img": " imgs/baihuo1.jpg",
+                "price": 21.8,
+                "sales": 639000,
+                "brand": "个人护理"
+            },
+            {
+                "id": 302,
+                "name": "高级化妆包大容量便携外出高级感新款PU皮初学者分层多层防水化妆包",
+                "img": " imgs/baihuo2.jpg",
+                "price": 5.76,
+                "sales": 4660,
+                "brand": "清洁整理"
+            },
+            {
+                "id": 303,
+                "name": "强陪伴感 | 会咬人 | 好养活 cjy",
+                "img": " imgs/baihuo3.jpg",
+                "price": "15000000",
+                "sales": 50,
+                "brand": "超强陪伴感"
+            },
+            {
+                "id": 304,
+                "name": "热门网红 水豚噜噜 仓鼠限定版 挂件",
+                "img": " imgs/baihuo4.jpg",
+                "price": "200",
+                "sales": "12.7万",
+                "brand": "玩偶挂件"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "name": "美妆",
+        "subCategories": [
+            "彩妆",
+            "面部清洁",
+            "身体洗护"
+        ],
+        "goodsList": [
+            {
+                "id": 401,
+                "name": "XIXI渐变腮红 提亮膨胀收缩 纯欲风一体",
+                "img": " imgs/meizhuang1.jpg",
+                "price": 8.45,
+                "sales": 10000,
+                "brand": "彩妆"
+            },
+            {
+                "id": 402,
+                "name": "摇滚动物园芭乐 卸妆膏 深层清洁控油舒缓 敏感肌专用",
+                "img": " imgs/meizhuang2.jpg",
+                "price": 29.75,
+                "sales": 109000,
+                "brand": "面部清洁"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "name": "饰品",
+        "subCategories": [
+            "耳饰",
+            "发卡胸针",
+            "颈饰",
+            "首师"
+        ],
+        "goodsList": [
+            {
+                "id": 501,
+                "name": "网红爆款 轻奢黑色蝴蝶项链女 ins风毛衣链 小众设计感 高级配饰",
+                "img": " imgs/shoushi1.jpg",
+                "price": 20.12,
+                "sales": "1.7万",
+                "brand": "颈饰"
+            },
+            {
+                "id": 502,
+                "name": "官方正品| 老凤祥 2025新款耳钉女 999银雪花 轻奢高级感 元旦礼盒送女友",
+                "img": " imgs/shoushi2.jpg",
+                "price": 52,
+                "sales": "10万",
+                "brand": "面部清洁"
+            }
+        ]
+    }
+]

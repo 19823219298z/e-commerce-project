@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>奇遇</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+    <div class="box" id="box">
+        <header>
+            <div class="con">
+                <section class="left">
+                    <!-- 登录/注册 -->
+                    <div class="login-register">
+                        <a href="login.html">登录/注册</a>
+                    </div>
+                    <!-- 个人中心 -->
+                    <div class="user-center">
+                        <a href="personal.html" target="_blank">个人中心</a>
+                    </div>
+                </section>
+                <section class="right">
+                    <ul class="nav">
+                        <li><a href="#">奇遇首页</a></li>
+                        <li><a href="#">已买到的宝贝</a></li>
+                        <li class="drop-down">
+                            <a href="#">我的奇遇 ▾</a>
+                            <ul class="drop-down-content">
+                                <li><a href="#">我的足迹</a></li>
+                                <li><a href="#">我的卡券包</a></li>
+                            </ul>
+                        </li>
+                        <li class="drop-down">
+                            <a href="#">收藏 ▾</a>
+                            <ul>
+                                <li><a href="#">收藏的宝贝</a></li>
+                                <li><a href="#">收藏的店铺</a></li>
+                            </ul>
+                        </li>
+                        <li class="drop-down">
+                            <a href="#">帮助中心 ▾</a>
+                            <ul>
+                                <li><a href="#">官方客服</a></li>
+                                <li><a href="#">商家客服</a></li>
+                                <li><a href="#">消息中心</a></li>
+                                <li><a href="#">意见反馈</a></li>
+                                <li><a href="#">举报中心</a></li>
+                            </ul>
+                        </li>
+                        <li class="about">
+                            <a href="about-us.html" target="_blank">关于我们</a>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+        </header>
+        <div class="download-banner">
+            <span class="banner-text">下载奇遇客户端双屏浏览更方便，还有机会领取5元无门槛红包</span>
+            <a href="down-load.html" target="_blank" class="banner-button">立即下载</a>
+            <img src="imgs/doub11.png" alt="双十一" class="doub11">
+        </div>
+        <nav>
+            <div class="shang">
+                <!-- logo -->
+                <a href="down-load.html" target="_blank"><img src="imgs/logo.png" alt="logo" class="logo"></a>
+                <!-- 搜索框 -->
+                <li class="search-con">
+                    <form>
+                        <input type="text" placeholder="请输入商品名称/品牌或编号">
+                        <a href="#" class="search">搜索</a>
+                    </form>
+                </li>
+            </div>
+            <div class="xia">
+                <!-- 分类列表 -->
+                <div class="classify">
+                    <span class="title">分类</span>
+                    <div>
+                        <span class="con">服装</span>
+                        <span> 裙装</span>
+                        <span> 外套</span>
+                        <span> 裤装</span>
+                        <span> 上衣</span>
+                    </div>
+                    <div>
+                        <span class="con">食品</span>
+                        <span>速食</span>
+                        <span>零食</span>
+                        <span>饮品</span>
+                        <span>养生</span>
+                    </div>
+                    <div>
+                        <span class="con">百货</span>
+                        <span>护理</span>
+                        <span>文具</span>
+                        <span>清洁整理</span>
+                        <span>日用</span>
+                    </div>
+                    <div>
+                        <span class="con">鞋包</span>
+                        <span>女鞋</span>
+                        <span>男鞋</span>
+                        <span>女包</span>
+                        <span>功能箱包</span>
+                    </div>
+                    <div>
+                        <span class="con">美妆</span>
+                        <span>彩妆</span>
+                        <span>面部清洁</span>
+                        <span>身体洗护</span>
+                        <span>美容</span>
+                    </div>
+                    <div>
+                        <span class="con">饰品</span>
+                        <span>耳饰</span>
+                        <span>发卡胸针</span>
+                        <span>颈饰</span>
+                        <span>手饰</span>
+                    </div>
+                </div>
+                <!-- 轮播图 -->
+                <div class="banner">
+                    <img src="imgs/banner1.jpg" alt="首页轮播图" id="banner">
+                </div>
+                <!-- 板块分支 -->
+                <div class="plate">
+                    <img src="imgs/plate1.jpg" alt="plate1">
+                    <img src="imgs/plate2.jpg" alt="plate2">
+                    <img src="imgs/plate3.jpg" alt="plate3">
+                    <img src="imgs/plate4.jpg" alt="plate4">
+                </div>
+            </div>
+        </nav>
+    </div>
+    <div class="guess-like">
+        <div class="like-coin">
+            <img src="imgs/like.svg" alt="like">
+        </div>
+        <p class="t">猜你喜欢</p>
+        <p>精选好物推荐</p>
+    </div>
+    <!-- 商品展示列表 -->
+    <div class="goodsOut">
+        <div id="goodsContainer"></div>
+    </div>
+    <!-- 悬浮侧边图标 -->
+    <div class="floating">
+        <a href="#box"><img src="imgs/top.svg" alt="top"></a>
+        <a href="shopping-cart.html"><img src="imgs/shopping-cart.svg" alt="shopping-cart"></a>
+    </div>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="footer-text">
+            <p>奇遇（Qiyu）—— 探索美好生活的电商平台，严选好物，不负相遇。</p>
+        </div>
+        <div class="footer-imgs">
+            <img src="imgs/footer1.avif" alt="footer1">
+            <img src="imgs/footer2.avif" alt="footer2">
+            <img src="imgs/footer3.avif" alt="footer3">
+            <img src="imgs/footer4.avif" alt="footer4">
+            <img src="imgs/footer5.avif" alt="footer5">
+            <img src="imgs/footer6.avif" alt="footer6">
+        </div>
+    </footer>
+    <script src="javascript/index.js"></script>
+
+</body>
+
+</html>

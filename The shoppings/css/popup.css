@@ -1,0 +1,108 @@
+@charset "utf-8";
+/* 弹窗样式 */
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.popup.show {
+    display: flex;
+}
+
+.popup-content {
+    background: linear-gradient(135deg, #fff 0%, #f8f0ff 100%);
+    border-radius: 16px;
+    width: 360px;
+    max-width: 90%;
+    box-shadow: 0 10px 40px rgba(221, 160, 221, 0.3);
+    overflow: hidden;
+    animation: popupSlideIn 0.3s ease;
+}
+
+@keyframes popupSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.popup-header {
+    padding: 20px 24px 16px;
+    border-bottom: 1px solid #f0f0f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#popup-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+}
+
+.popup-close {
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #999;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0;
+    transition: color 0.2s;
+}
+
+.popup-close:hover {
+    color: #e4393c;
+}
+
+.popup-body {
+    padding: 24px;
+}
+
+#popup-message {
+    margin: 0;
+    font-size: 15px;
+    color: #666;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.popup-footer {
+    padding: 16px 24px 24px;
+    display: flex;
+    justify-content: center;
+}
+
+.popup-btn {
+    background: linear-gradient(135deg, #e4393c 0%, #c9182b 100%);
+    color: white;
+    border: none;
+    padding: 12px 48px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 4px 15px rgba(228, 57, 60, 0.3);
+}
+
+.popup-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(228, 57, 60, 0.4);
+}
+
+.popup-btn:active {
+    transform: translateY(0);
+}

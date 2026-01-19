@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户登录</title>
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/popup.css">
+</head>
+<body>
+    <div class="con">
+        <img src="imgs/logo.png" alt="logo" class="logo">
+        <p class="title">用户登录</p>
+        <form id="loginForm">
+            <div class="form-line">
+                <label for="username">用户名：</label>
+                <input type="text" id="username" name="username" required placeholder="请输入用户名（001）">
+            </div>
+            <div class="form-line">
+                <label for="password">密码：</label>
+                <input type="password" id="password" name="password" required placeholder="请输入密码（zzz11111）">
+            </div>
+            <div class="form-line">
+                <label for="verifyCode">验证码：</label>
+                <input type="text" id="verifyCode" name="verifyCode" required placeholder="请输入验证码（10s失效）">
+                <span id="showVer"></span>
+            </div>
+            <button type="submit">登录</button>
+        </form>
+        <p class="register">未注册用户可<a href="register.html">前往注册</a>后登录</p>
+    </div>
+
+    <script src="javascript/popup.js"></script>
+    <script src="javascript/login.js"></script>
+</body>
+</html>

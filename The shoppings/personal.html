@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人中心</title>
+    <link rel="stylesheet" href="css/personal.css">
+</head>
+
+<body>
+    <!-- 顶部导航栏 -->
+    <header>
+        <div class="con">
+            <section class="left">
+                <!-- logo -->
+                <a href="index.html" target="_blank">
+                    <img src="imgs/logo.png" alt="logo" class="logo">
+                </a>
+            </section>
+            <section class="right">
+                <div class="user-actions">
+                    <a href="settings.html" target="_blank" class="settings">⚙️ 设置</a>
+                    <a href="#" class="logout">退出登录</a>
+                </div>
+            </section>
+        </div>
+    </header>
+
+    <!-- 用户信息区域（背景图 + 头像 + 用户名） -->
+    <div class="user-profile">
+        <div class="profile-bg">
+            <img src="imgs/bg.jpg" alt="背景图">
+        </div>
+        <div class="profile-info">
+            <div class="avatar">
+                <img src="imgs/touxiang.jpg" alt="用户头像">
+            </div>
+            <div class="username">
+                <span>奇遇用户</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 主体内容区域 -->
+    <div class="main-content">
+        <div class="con">
+            <!-- 快捷功能区 -->
+            <div class="quick-functions">
+                <div class="function-item">
+                    <img src="imgs/dingdan.svg" alt="订单">
+                    <span>我的订单</span>
+                </div>
+                <a href="shopping-cart.html" target="_blank" class="function-item">
+                    <img src="imgs/shopping-cart.svg" alt="购物车">
+                    <span>购物车</span>
+                </a>
+                <div class="function-item">
+                    <img src="imgs/shoucang.svg" alt="收藏">
+                    <span>我的收藏</span>
+                </div>
+                <div class="function-item">
+                    <img src="imgs/dizhi.svg" alt="地址">
+                    <span>收货地址</span>
+                </div>
+            </div>
+
+            <!-- 订单管理区 -->
+            <div class="order-section">
+                <h2>我的订单</h2>
+                <div class="order-list">
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="footer-text">
+            <p>奇遇（Qiyu）—— 探索美好生活的电商平台，严选好物，不负相遇。</p>
+        </div>
+    </footer>
+
+    <script src="javascript/personal.js"></script>
+</body>
+
+</html>

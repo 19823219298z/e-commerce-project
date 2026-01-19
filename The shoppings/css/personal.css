@@ -1,0 +1,379 @@
+@charset "utf-8";
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Microsoft YaHei", "微软雅黑", Arial, sans-serif;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 顶部导航栏 */
+header {
+    background: linear-gradient(135deg, rgb(255,228,225) 0%, rgb(255, 208, 220) 30%, rgb(232, 180, 216) 70%, rgb(221, 160, 221) 100%);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    position: relative;
+    z-index: 100;
+    border-bottom: 3px solid rgb(237, 71, 168);
+}
+
+header .con {
+    width: 1200px;
+    margin: 0 auto;
+    height: 60px;
+    line-height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+header .left {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+header .logo {
+    height: 40px;
+    width: auto;
+    vertical-align: middle;
+}
+
+header .right {
+    display: flex;
+    align-items: center;
+}
+
+/* 设置和退出登录在同一div里 */
+header .user-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header .user-actions a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    padding: 8px 15px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+header .user-actions a:hover {
+    background-color: #f0f0f0;
+    color: #e4393c;
+}
+
+header .user-actions .settings:hover,
+header .user-actions .logout:hover {
+    color: #e4393c;
+}
+
+/* 用户信息区域 */
+.user-profile {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+}
+
+.profile-bg {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.profile-bg::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 150px;
+    background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(245,245,245,1));
+    pointer-events: none;
+}
+
+.profile-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-info {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    z-index: 10;
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    margin: 0 auto 15px;
+    background-color: #fff;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.username {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+/* 主体内容区域 */
+.main-content {
+    flex: 1;
+    padding: 30px 0;
+}
+
+.main-content .con {
+    width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 快捷功能区 */
+.quick-functions {
+    display: flex;
+    justify-content: space-around;
+    background-color: #fff;
+    padding: 30px 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.function-item {
+    text-align: center;
+    cursor: pointer;
+    padding: 15px 25px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.function-item:hover {
+    background-color: #f8f8f8;
+    transform: translateY(-2px);
+}
+
+.function-item img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+}
+
+.function-item span {
+    display: block;
+    font-size: 14px;
+    color: #333;
+}
+
+/* 订单管理区 */
+.order-section {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.order-section h2 {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.order-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.order-item {
+    border: 1px solid #eee;
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+}
+
+.order-item:hover {
+    border-color: #e4393c;
+    box-shadow: 0 2px 8px rgba(228,57,60,0.1);
+}
+
+.order-products {
+    padding: 15px;
+}
+
+.order-product {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    gap: 15px;
+}
+
+.order-product:first-child {
+    padding-top: 0;
+}
+
+.order-product:last-child {
+    padding-bottom: 0;
+}
+
+.order-product img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #eee;
+}
+
+.order-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background-color: #fafafa;
+    border-top: 1px solid #eee;
+}
+
+.order-total {
+    font-size: 15px;
+    color: #e4393c;
+    font-weight: bold;
+}
+
+.received-btn {
+    position: static;
+    padding: 8px 20px;
+    background-color: #e4393c;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.received-btn:hover {
+    background-color: #c03538;
+}
+
+.received-btn:active {
+    transform: scale(0.95);
+}
+
+
+.order-details .product-price {
+    font-size: 14px;
+    color: #e4393c;
+    font-weight: bold;
+}
+
+/* 已收货按钮 */
+.received-btn {
+    position: absolute;
+    right: 15px;
+    bottom: 15px;
+    padding: 8px 20px;
+    background-color: #e4393c;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.received-btn:hover {
+    background-color: #c03538;
+}
+
+.received-btn:active {
+    transform: scale(0.95);
+}
+
+/* 空订单提示 */
+.empty-order {
+    text-align: center;
+    padding: 40px 20px;
+    color: #999;
+}
+
+.empty-order img {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 15px;
+    opacity: 0.5;
+}
+
+.empty-order p {
+    font-size: 14px;
+}
+
+/* 页脚 */
+footer {
+    background-color: #333;
+    color: #999;
+    padding: 30px 0;
+    margin-top: auto;
+}
+
+.footer-text {
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    header .con,
+    .main-content .con {
+        width: 100%;
+        padding: 0 15px;
+    }
+
+    .quick-functions {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .function-item {
+        flex: 0 0 45%;
+    }
+
+    .order-content {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .order-item > img {
+        width: 60px;
+        height: 60px;
+    }
+}

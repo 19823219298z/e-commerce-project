@@ -1,0 +1,524 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    list-style: none;
+    font-family: serif;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+/* 渐变背景*/
+body {
+    position: relative;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(to bottom,
+            rgba(255, 0, 38, 0.804) 2%,
+            rgba(246, 29, 112, 0.555) 4%,
+            rgba(245, 213, 235, 0.493) 7%,
+            white 100%);
+}
+
+/* Header*/
+header {
+    background: white;
+    color: rgb(28, 28, 28);
+    height: 36px;
+    line-height: 36px;
+    position: relative;
+    z-index: 999;
+}
+
+header .con {
+    width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header .con .left {
+    float: left;
+    position: relative;
+    height: 36px;
+}
+
+/* 登录/注册和个人中心共享样式 */
+.box header .login-register,
+.box header .user-center {
+    display: inline-block;
+    height: 36px;
+    line-height: 36px;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+header .con .left a {
+    position: absolute;
+    top: 0;
+    left: 2px;
+    color: rgb(0, 0, 0);
+    font-size: 14px;
+    font-weight: 510;
+}
+
+header .con .left a:hover {
+    color: #f40;
+}
+
+/* 右侧容器布局 */
+header .con .right {
+    float: right;
+}
+
+header .right .nav>li {
+    float: left;
+    margin: 0 5px;
+}
+
+header .right .nav a {
+    display: block;
+    color: rgb(0, 0, 0);
+    padding: 0 8px;
+    height: 36px;
+    line-height: 36px;
+    font-size: 14px;
+    font-weight: 510;
+}
+
+header .right .nav .about a {
+    color: #f40;
+}
+
+header .right .nav>li>a {
+    color: rgb(0, 0, 0);
+    font-size: 14px;
+    font-weight: 510;
+}
+
+/* 下载横幅 */
+.download-banner {
+    margin-top: 30px;
+    text-align: center;
+    padding: 5px 0;
+    position: relative;
+}
+
+.download-banner .banner-text {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 900;
+    font-family: "Microsoft YaHei", "微软雅黑", "PingFang SC", "苹方", sans-serif;
+    margin-right: 15px;
+    letter-spacing: 1px;
+}
+
+.download-banner .banner-button {
+    display: inline-block;
+    background: white;
+    color: #f40;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 7px 12px;
+    border-radius: 10px;
+    animation: scaleLoop 2.5s linear infinite;
+}
+.download-banner .doub11{
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    width: 240px;
+    height: 190px;
+    animation: scaleLoop 2s linear infinite;
+    cursor: pointer;
+}
+
+/* 定义放大缩小的关键帧 */
+@keyframes scaleLoop {
+  0% {
+    transform: scale(1); 
+  }
+  50% {
+    transform: scale(1.15); 
+  }
+  100% {
+    transform: scale(1); 
+  }
+}
+
+/* 下拉菜单核心 */
+header .right .nav .drop-down {
+    height: 36px;
+    position: relative;
+    cursor: pointer;
+}
+
+header .right .nav .drop-down > a {
+    display: block;
+    padding: 0 8px;
+    height: 36px;
+    line-height: 36px;
+}
+
+header .right .nav .drop-down ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 120px;
+    background-color: #ffffff;
+    border: 1px solid #d5d5d5;
+    z-index: 9999;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    padding: 0;
+    margin: 0;
+}
+
+header .right .nav .drop-down ul li a {
+    display: block;
+    padding: 10px 12px;
+    line-height: 1.5;
+    color: rgb(35, 35, 35);
+    height: auto;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+header .right .nav .drop-down ul li a:hover {
+    background-color: #f5f5f5;
+    color: #f40;
+}
+
+/* 只有鼠标悬停在触发链接上时才显示下拉菜单 */
+header .right .nav .drop-down:hover > ul {
+    display: block;
+}
+
+.box {
+    width: 100%;
+    height: 750px;
+    overflow: hidden;
+    position: relative;
+}
+
+/*nav*/
+/*nav上方内容*/
+nav .shang {
+    width: 1200px;
+    height: 190px;
+    position: relative;
+    margin-bottom: 5px;
+}
+
+/*logo*/
+nav .shang .logo {
+    width: 200px;
+    height: 110px;
+    position: absolute;
+    top: 20px;
+    left: 150px;
+}
+
+/*搜索*/
+nav .shang .search-con {
+    position: absolute;
+    top: 60px;
+    left: 410px;
+    /* 调整位置以适应放大后的搜索栏 */
+}
+
+/* 搜索区域容器*/
+nav .shang .search-con form {
+    display: flex;
+    width: 750px;
+    height: 50px;
+    border: 3px solid #f40;
+    border-radius: 15px;
+    background: white;
+    box-sizing: border-box;
+    box-shadow: 4px 6px 12px 2px rgba(79, 72, 85, 0.3);
+    overflow: hidden;
+    padding: 2px;
+}
+
+/*中间的搜索栏*/
+nav .shang .search-con input {
+    flex: 1;
+    height: 100%;
+    border: none;
+    border-radius: 10px 0 0 10px;
+    color: #333;
+    line-height: 40px;
+    background: white;
+    padding-left: 20px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+/* 搜索按钮*/
+nav .shang .search-con .search {
+    height: 100%;
+    line-height: 40px;
+    text-align: center;
+    color: white;
+    background: #f40;
+    border: none;
+    border-radius: 10px;
+    padding: 0 20px;
+    box-shadow: none;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+
+/*板块2*/
+nav .xia {
+    width: 1200px;
+    height: 700px;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+/* 框1分类 */
+nav .xia .classify {
+    position: absolute;
+    top: 10px;
+    left: 50px;
+    padding: 25px 15px;
+    line-height: 50px;
+    border-radius: 18px;
+    background: #d6d6d656;
+}
+
+nav .xia .classify .title {
+    font-size: 20px;
+    font-weight: 200;
+}
+
+nav .xia .classify .con {
+    font-weight: 100;
+    font-size: 18px;
+}
+
+nav .xia .classify div span:hover {
+    color: #f40;
+    cursor: pointer;
+}
+
+/*框2轮播图*/
+nav .xia .banner {
+    display: block;
+    border-radius: 20px;
+    width: 740px;
+    position: absolute;
+    top: -5px;
+    left: 360px;
+    z-index: 1;
+    opacity: 1;
+}
+
+/* 调整banner内部图片的样式 */
+nav .xia .banner img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+/* 为轮播图片添加过渡效果 */
+#banner {
+    transition: opacity 0.8s ease-in-out;
+}
+
+/* 框3图片列表 */
+nav .plate {
+    position: absolute;
+    top: -5px;
+    left: 1120px;
+}
+
+nav .plate>img {
+    display: block;
+    float: right;
+    height: 100px;
+    width: 300px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+nav .plate>img:hover {
+    transform: scale(1.05);
+}
+
+/*猜你喜欢*/
+.guess-like {
+    padding: 0 50px;
+    width: 1200px;
+    color: #f40;
+    cursor: pointer;
+}
+
+.guess-like .like-coin {
+    display: block;
+    width: 38px;
+    height: 38px;
+    border-radius: 19px;
+    background-color: rgb(255, 206, 188);
+    text-align: center;
+    line-height: 30px;
+    margin-right: 10px;
+    float: left;
+}
+
+.guess-like img {
+    width: 20px;
+    height: 20px;
+    padding: 8px;
+}
+
+.guess-like .t {
+    font-size: 19px;
+}
+
+
+/*商品格式设置*/
+.goodsOut {
+    width: 1200px;
+    margin: 20px auto;
+}
+
+/* 商品容器*/
+#goodsContainer {
+    display: flex;
+    /*超出换行*/
+    flex-wrap: wrap;
+    gap: 15px;
+    row-gap: 20px;
+    width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.goods-card {
+    width: 200px;
+    padding: 10px;
+    border: 1px solid rgb(245, 238, 238);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    background: rgba(253, 239, 249, 0.866);
+    cursor: pointer;
+}
+
+/*商品图片*/
+.goods-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+
+/*商品名称*/
+.goods-name {
+    font-size: 15px;
+    line-height: 1.4;
+    text-overflow: ellipsis;
+}
+
+/*商品价格*/
+.goods-price {
+    font-size: 16px;
+    color: rgb(255, 85, 0);
+    font-weight: bold;
+}
+
+/*商品销量*/
+.goods-sales {
+    font-size: 12px;
+    color: rgb(87, 87, 87);
+}
+
+
+
+/* 侧边悬浮图案 */
+.floating {
+    position: fixed;
+    bottom: 150px;
+    right: 15px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* 样式设置 */
+.floating a {
+    display: block;
+    width: 40px;
+    height: 40px;
+    border: 2px solid #f40;
+    border-radius: 50%;
+    background-color: #fff;
+    text-align: center;
+    line-height: 40px;
+    transition: all 0.2s;
+}
+
+.floating a img {
+    width: 24px;
+    height: 24px;
+    vertical-align: middle;
+    padding: 0;
+}
+
+.floating a:hover {
+    background-color: #f40;
+    border-color: #f40;
+}
+
+.floating a:hover img {
+    filter: invert(100%) sepia(100%) saturate(0%);
+}
+
+
+
+
+footer {
+    background-color: rgba(59, 68, 78, 0.608);
+    position: relative;
+    width: 100%;
+    padding: 15px 2px;
+    position: relative;
+}
+
+.footer-text {
+    color: aliceblue;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.footer-text a {
+    margin-left: 10px;
+}
+
+.footer-text a:hover {
+    text-decoration: underline;
+}
+
+.footer-imgs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 0 20px;
+}
+
+.footer-imgs img {
+    height: 30px;
+    width: auto;
+    object-fit: contain;
+}
